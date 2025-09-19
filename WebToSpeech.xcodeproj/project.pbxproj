@@ -260,6 +260,7 @@
 			buildRules = (
 			);
 			dependencies = (
+				2349B8742D2AF78B0095F0BA /* PBXTargetDependency */,
 				23B048622D2717050078B59C /* PBXTargetDependency */,
 			);
 			fileSystemSynchronizedGroups = (
@@ -443,6 +444,10 @@
 /* End PBXSourcesBuildPhase section */
 
 /* Begin PBXTargetDependency section */
+		2349B8742D2AF78B0095F0BA /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			productRef = 2349B8732D2AF78B0095F0BA /* SwiftSoup */;
+		};
 		23B048482D27008E0078B59C /* PBXTargetDependency */ = {
 			isa = PBXTargetDependency;
 			target = 23B048362D27008B0078B59C /* Web To Speech */;
@@ -870,6 +875,11 @@
 
 /* Begin XCSwiftPackageProductDependency section */
 		234830092D25B48B000C7BFF /* SwiftSoup */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 234830082D25B48B000C7BFF /* XCRemoteSwiftPackageReference "SwiftSoup" */;
+			productName = SwiftSoup;
+		};
+		2349B8732D2AF78B0095F0BA /* SwiftSoup */ = {
 			isa = XCSwiftPackageProductDependency;
 			package = 234830082D25B48B000C7BFF /* XCRemoteSwiftPackageReference "SwiftSoup" */;
 			productName = SwiftSoup;

@@ -47,7 +47,8 @@ class SpeechSynthesizer: NSObject, AVSpeechSynthesizerDelegate {
 
     func synthesizeSpeech(from text: String) async throws -> AVAudioPCMBuffer {
         let utterance = AVSpeechUtterance(string: text)
-        utterance.voice = AVSpeechSynthesisVoice(language: "en-US")
+        print(AVSpeechSynthesisVoice.speechVoices())
+//        utterance.voice = AVSpeechSynthesisVoice(language: "en-US")
 
         group.enter()
         
